@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>إيه العريقي - إعلامية</title>
+  <style>
+    body {
+      font-family: 'Tahoma', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #000, #3a3a3a);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      background: #111;
+      padding: 40px;
+      text-align: center;
+      animation: fadeInDown 2s ease;
+    }
+    header h1 {
+      font-size: 3em;
+      color: #f5c518;
+      margin: 0;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      animation: glow 2s infinite alternate;
+    }
+    nav {
+      margin-top: 20px;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #f5c518;
+    }
+    section {
+      padding: 60px;
+      text-align: center;
+      animation: fadeInUp 2s ease;
+    }
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 15px;
+      width: 250px;
+      transition: transform 0.5s, box-shadow 0.5s;
+      animation: zoomIn 1.5s ease;
+    }
+    .card:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 30px #f5c518;
+    }
+    footer {
+      background: #111;
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+      animation: fadeIn 3s ease;
+    }
+    .contact a {
+      color: #f5c518;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Animations */
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes zoomIn {
+      from {opacity: 0; transform: scale(0.8);}
+      to {opacity: 1; transform: scale(1);}
+    }
+    @keyframes glow {
+      from {text-shadow: 0 0 10px #f5c518;}
+      to {text-shadow: 0 0 30px #f5c518;}
+    }
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>إيه العريقي</h1>
+    <nav>
+      <a href="#about">من أنا</a>
+      <a href="#services">الخدمات</a>
+      <a href="#portfolio">الأعمال</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>من أنا</h2>
+    <p>إعلامية متخصصة في الإعلانات الصوتية للشركات، أساعدك في إيصال رسالتك بأفضل طريقة.</p>
+  </section>
+
+  <section id="services">
+    <h2>الخدمات</h2>
+    <div class="services">
+      <div class="card">
+        <h3>إعلانات صوتية</h3>
+        <p>تسجيل إعلانات بجودة عالية وصوت مؤثر.</p>
+      </div>
+      <div class="card">
+        <h3>كتابة نصوص</h3>
+        <p>صياغة نصوص إعلانية جذابة ومؤثرة.</p>
+      </div>
+      <div class="card">
+        <h3>مونتاج صوتي</h3>
+        <p>مكساج ومؤثرات صوتية احترافية.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio">
+    <h2>الأعمال</h2>
+    <p>استمع إلى عينات من أعمالي الصوتية قريباً...</p>
+  </section>
+
+  <section id="contact">
+    <h2>تواصل معي</h2>
+    <div class="contact">
+      <p>📞 الهاتف: <a href="tel:735803301">735803301</a></p>
+      <p>✉️ البريد الإلكتروني: <a href="mailto:info@ea-alareqi.com">info@ea-alareqi.com</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 جميع الحقوق محفوظة - إيه العريقي</p>
+  </footer>
+</body>
+</html>
